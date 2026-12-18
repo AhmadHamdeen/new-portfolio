@@ -1,170 +1,1196 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#2E49D9" />
-    <meta name="description" content="Ahmad Hamdeen — Digital Marketing Strategist, Trainer, and Career Coach." />
-    <link rel="icon" type="image/png" href="/manus-storage/ah-monogram_96ca1130.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <title>Ahmad Hamdeen — Digital Marketing Strategist</title>
-  </head>
-  <body>
-    <div class="site-shell">
-      <header class="site-header">
-        <a class="brand" href="#top" aria-label="Ahmad Hamdeen home">
-          <img src="/manus-storage/ah-monogram_96ca1130.png" alt="" class="brand__mark" />
-          <span class="brand__wordmark">ahmad hamdeen</span>
-        </a>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmad Hamdeen · Digital marketing strategist and trainer</title>
+<meta name="description" content="Ahmad Hamdeen is a digital marketing strategist and trainer in Egypt. He runs paid campaigns for e-commerce and service brands, and trains marketers and freelancers in Egypt and the Gulf.">
+<meta name="author" content="Ahmad Hamdeen">
+<meta name="theme-color" content="#FBF9F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="./">
+<!-- Social preview. recap-poster.jpg is uploaded next to this file. -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ahmad Hamdeen · Digital marketing strategist and trainer">
+<meta property="og:description" content="Paid campaigns for e-commerce and service brands, and training for marketers and freelancers in Egypt and the Gulf.">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="ar">
+<meta property="og:image" content="recap-poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23A03A1E'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23FFFDFA' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+/* Set theme and language before first paint so nothing flashes. */
+(function () {
+  var d = document.documentElement;
+  try {
+    var t = localStorage.getItem('ah-theme');
+    if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+    var l = localStorage.getItem('ah-lang');
+    if (l === 'ar' || l === 'en') {
+      d.setAttribute('lang', l);
+      d.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+    }
+  } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ahmad Hamdeen",
+  "alternateName": "أحمد حمدين",
+  "jobTitle": "Digital marketing strategist and trainer",
+  "description": "Digital marketing strategist and trainer working in Egypt and the Gulf. Paid campaigns for e-commerce and service brands, and cohort training for institutions.",
+  "address": { "@type": "PostalAddress", "addressCountry": "EG" },
+  "knowsLanguage": ["ar", "en"],
+  "sameAs": ["https://www.linkedin.com/in/ahmad-hamdeen/"]
+}
+</script>
+<style>
+/* ---------------------------------------------------------------
+   Ahmad Hamdeen, single page portfolio.
+   One file, no framework, no build step.
+   --------------------------------------------------------------- */
 
-        <input class="menu-check" type="checkbox" id="menu-check" aria-label="Toggle navigation" />
-        <label class="menu-label" for="menu-check"><span></span><span></span></label>
+:root {
+  --bg: #FBF9F6;
+  --surface: #F3EEE7;
+  --ink: #17140F;
+  --ink-2: #4E4840;
+  --ink-3: #6E675D;
+  --line: #E3DCD2;
+  --accent: #A03A1E;
+  --accent-hover: #7E2C15;
+  --accent-soft: #F7E9E1;
+  --on-accent: #FFFDFA;
+  --focus: #A03A1E;
 
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a href="#journey">Journey</a>
-          <a href="#expertise">Expertise</a>
-          <a href="#work">Work</a>
-          <a href="#connect">Connect</a>
-          <a class="site-nav__mobile-cta" href="https://drive.google.com/file/d/16XgUredmEN23Xi036oYxJY0wj9p6abs5/view?usp=sharing" target="_blank" rel="noreferrer">View CV <span>↗</span></a>
-        </nav>
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --ar: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
 
-        <a class="text-button text-button--desktop" href="https://drive.google.com/file/d/16XgUredmEN23Xi036oYxJY0wj9p6abs5/view?usp=sharing" target="_blank" rel="noreferrer">My CV <span>↓</span></a>
-      </header>
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3125rem;
+  --step-2: clamp(1.4375rem, 1.2rem + 0.9vw, 1.75rem);
+  --step-3: clamp(1.875rem, 1.35rem + 2.2vw, 2.875rem);
+  --step-4: clamp(2.5rem, 1.5rem + 4.2vw, 4.5rem);
 
-      <main id="top">
-        <section class="hero-section">
-          <div class="hero-section__grid"></div>
-          <div class="hero-section__content">
-            <div class="hero-copy reveal reveal--delay-1">
-              <div class="section-label"><span class="section-label__rule"></span><span>Digital marketing / Training / Coaching</span></div>
-              <p class="hero-kicker">A strategist for the work behind the work.</p>
-              <h1>Ahmad <em>Hamdeen</em></h1>
-              <p class="hero-role">Digital Marketing Strategist <span>/</span> Trainer <span>/</span> Career Coach</p>
-              <p class="hero-lead">I help businesses and ambitious freelancers grow through data-driven digital marketing strategies, high-performing ad campaigns, and practical mentorship.</p>
-              <p class="hero-body">With 6+ years across digital marketing, media buying, and professional freelancing, I combine industry practice with human-centered training to prepare people and institutions for real market success.</p>
-              <div class="hero-actions">
-                <a class="button button--primary" href="https://linkedin.com/in/ahmad-hamdeen" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
-                <a class="button button--outline" href="mailto:ahmed_hamdeen@hotmail.com">Email me <span>✉</span></a>
-              </div>
-              <a class="hero-scroll" href="#journey"><span>Scroll to explore</span><span>↓</span></a>
-            </div>
+  --s-1: 0.5rem;
+  --s-2: 0.75rem;
+  --s-3: 1rem;
+  --s-4: 1.5rem;
+  --s-5: 2rem;
+  --s-6: 3rem;
+  --s-7: 4rem;
 
-            <div class="hero-portrait-wrap reveal reveal--delay-2">
-              <div class="hero-portrait__halo"></div>
-              <div class="hero-portrait__caption"><span>AH / 2026</span><span>Strategy with intent</span></div>
-              <img class="hero-portrait" src="/manus-storage/ahmad-hamdeen_1db09011.png" alt="Ahmad Hamdeen in a suit, standing with folded arms" />
-            </div>
-          </div>
-          <div class="hero-proof-row">
-            <div class="hero-proof"><strong>6+</strong><span>years in digital marketing</span></div>
-            <div class="hero-proof"><strong>4+</strong><span>years of practical training</span></div>
-            <div class="hero-proof"><strong>03</strong><span>regional markets served</span></div>
-          </div>
-        </section>
+  --w: 71rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --radius: 3px;
+}
 
-        <section class="journey-section section-blue" id="journey">
-          <div class="blueprint-overlay"></div>
-          <div class="section-frame section-frame--journey">
-            <div class="journey-intro reveal">
-              <div class="section-label section-label--light"><span class="section-label__rule"></span><span>01 / My journey</span></div>
-              <h2>From strategist  
-<em>to mentor.</em></h2>
-              <p class="section-intro section-intro--light">Over the last 4+ years as a trainer, I have delivered programs that bridge practical skills with career outcomes — from foundational freelancing and digital marketing principles to advanced media buying and strategic career growth.</p>
-              <a class="arrow-link arrow-link--light" href="#expertise"><span>See the capabilities</span><span>↗</span></a>
-            </div>
-            <div class="journey-side-note reveal reveal--delay-1"><span class="side-note__line"></span><p>Make the next step  
-feel possible.</p></div>
-          </div>
-        </section>
+[data-theme="dark"] {
+  --bg: #141210;
+  --surface: #1D1A16;
+  --ink: #F6F1E9;
+  --ink-2: #C9C1B5;
+  --ink-3: #A09689;
+  --line: #322C25;
+  --accent: #EE9A72;
+  --accent-hover: #F6B294;
+  --accent-soft: #2A1C14;
+  --on-accent: #191410;
+  --focus: #EE9A72;
+}
 
-        <section class="vision-section section-paper">
-          <div class="section-frame vision-layout">
-            <div class="vision-title reveal">
-              <div class="section-label"><span class="section-label__rule"></span><span>02 / Direction</span></div>
-              <h2>Empowering  
-<em>digital futures.</em></h2>
-            </div>
-            <div class="vision-copy reveal reveal--delay-1">
-              <p class="display-quote">“The best training does not stop at understanding. It gives people the confidence to make a move.”</p>
-              <div class="vision-columns">
-                <article><div class="mini-index">01</div><h3>My vision</h3><p>Elevate professional capability by making digital marketing and freelancing accessible, practical, and outcome-oriented.</p></article>
-                <article><div class="mini-index">02</div><h3>My mission</h3><p>Deliver training grounded in industry best practices, with mentorship that supports learners beyond the classroom.</p></article>
-              </div>
-            </div>
-          </div>
-        </section>
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141210;
+    --surface: #1D1A16;
+    --ink: #F6F1E9;
+    --ink-2: #C9C1B5;
+    --ink-3: #A09689;
+    --line: #322C25;
+    --accent: #EE9A72;
+    --accent-hover: #F6B294;
+    --accent-soft: #2A1C14;
+    --on-accent: #191410;
+    --focus: #EE9A72;
+  }
+}
 
-        <section class="roles-section section-blue-deep">
-          <div class="section-frame">
-            <div class="roles-heading reveal">
-              <div class="section-label section-label--light"><span class="section-label__rule"></span><span>03 / How I contribute</span></div>
-              <h2>Three ways to  
-<em>move forward.</em></h2>
-              <p class="section-intro section-intro--light">The work changes shape, but the through-line stays the same: make strategy clearer, skills sharper, and momentum more useful.</p>
-            </div>
-            <div class="role-card-list">
-              <article class="role-card reveal"><div class="role-card__topline"><span>01</span><span>◒</span></div><h3>Digital Marketing Strategist</h3><p>Build full-funnel plans that connect positioning, paid media, creative testing, and the commercial goal behind every campaign.</p><div class="role-card__arrow">›</div></article>
-              <article class="role-card reveal reveal--delay-1"><div class="role-card__topline"><span>02</span><span>⌁</span></div><h3>Freelancing Coach &amp; Mentor</h3><p>Turn scattered skills into a clear offer, a credible portfolio, and a practical path to market-ready freelance work.</p><div class="role-card__arrow">›</div></article>
-              <article class="role-card reveal reveal--delay-2"><div class="role-card__topline"><span>03</span><span>✦</span></div><h3>Trainer &amp; Facilitator</h3><p>Deliver sessions that move beyond theory: live examples, structured practice, and feedback learners can use immediately.</p><div class="role-card__arrow">›</div></article>
-            </div>
-          </div>
-        </section>
+*, *::before, *::after { box-sizing: border-box; }
 
-        <section class="milestones-section section-paper" id="work">
-          <div class="section-frame">
-            <div class="milestones-heading reveal">
-              <div class="section-label"><span class="section-label__rule"></span><span>04 / Proof in practice</span></div>
-              <h2>Professional milestones  
-<em>in digital marketing.</em></h2>
-              <p class="section-intro">A few signals from the work: strategic thinking paired with close attention to what the numbers, audience, and business are saying.</p>
-            </div>
-            <div class="campaign-grid">
-              <article class="campaign-feature reveal"><div class="campaign-feature__media"><img src="/manus-storage/campaign-meta_713a8f78.png" alt="Meta ads campaign performance visual" /></div><div class="campaign-feature__meta"><span>Campaign snapshot / 01</span><span>↗</span></div><h3>Paid media built for a decision.</h3><p>Structure the account, clarify the signal, and give every optimization a reason to exist.</p></article>
-              <div class="campaign-stack">
-                <article class="campaign-card reveal reveal--delay-1"><div class="campaign-card__media"><img src="/manus-storage/campaign-revenue_5de6aa4f.png" alt="Revenue and campaign performance visual" /></div><div class="campaign-card__body"><span>Campaign snapshot / 02</span><h3>Better questions. Better returns.</h3><p>Performance improves when every metric is connected to a meaningful business outcome.</p></div></article>
-                <article class="campaign-card campaign-card--dark reveal reveal--delay-2"><div class="campaign-card__media"><img src="/manus-storage/campaign-generated_f3eddb44.png" alt="Digital marketing campaign creative visual" /></div><div class="campaign-card__body"><span>Creative signal / 03</span><h3>Creative is part of the strategy.</h3><p>Translate audience insight into work that earns attention before it asks for action.</p></div></article>
-              </div>
-            </div>
-          </div>
-        </section>
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
 
-        <section class="expertise-section section-blue" id="expertise">
-          <div class="section-frame">
-            <div class="expertise-heading reveal"><div class="section-label section-label--light"><span class="section-label__rule"></span><span>05 / Core expertise</span></div><h2>Driving digital  
-<em>success.</em></h2><p class="section-intro section-intro--light">A broad, practical toolkit for the strategic and human parts of digital work.</p></div>
-            <div class="expertise-grid">
-              <article class="expertise-card reveal"><div class="expertise-card__icon">◎</div><div><div class="expertise-card__eyebrow">Marketing &amp; Strategy</div><ul><li><span>✓</span>Media buying across Meta, Google Ads, and TikTok</li><li><span>✓</span>Paid advertising strategy and optimization</li><li><span>✓</span>Brand positioning and growth planning</li></ul></div></article>
-              <article class="expertise-card reveal reveal--delay-1"><div class="expertise-card__icon">✦</div><div><div class="expertise-card__eyebrow">Training &amp; Coaching</div><ul><li><span>✓</span>Freelancing foundations</li><li><span>✓</span>Career coaching and skill development</li><li><span>✓</span>Digital marketing fundamentals</li></ul></div></article>
-              <article class="expertise-card reveal reveal--delay-2"><div class="expertise-card__icon">◫</div><div><div class="expertise-card__eyebrow">Industry Scope</div><ul><li><span>✓</span>Medical, e-commerce, and service businesses</li><li><span>✓</span>Egypt, GCC including Oman, and Europe</li><li><span>✓</span>Individuals, institutions, and training partners</li></ul></div></article>
-            </div>
-          </div>
-        </section>
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: var(--step-0);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
 
-        <section class="services-section section-paper">
-          <div class="section-frame services-layout">
-            <div class="services-visual reveal"><div class="services-visual__image"><img src="/manus-storage/blueprint-campaign-texture_654b035d.png" alt="Abstract blue blueprint texture" /></div><div class="services-visual__stamp">AH  
-<span>Field notes</span></div></div>
-            <div class="services-copy reveal reveal--delay-1"><div class="section-label"><span class="section-label__rule"></span><span>06 / Services</span></div><h2>Tailored for  
-<em>your success.</em></h2><p class="section-intro">Choose the kind of momentum you need — from sharper campaigns to more confident people behind them.</p><div class="service-list"><a href="#connect"><span><b>01</b>Digital marketing strategy</span><span>↗</span></a><a href="#connect"><span><b>02</b>Paid media audit &amp; optimization</span><span>↗</span></a><a href="#connect"><span><b>03</b>Freelancing program design</span><span>↗</span></a><a href="#connect"><span><b>04</b>Career coaching &amp; mentoring</span><span>↗</span></a></div></div>
-          </div>
-        </section>
+h1, h2, h3, h4 { margin: 0; font-weight: 400; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+ul, ol, dl, dd { margin: 0; padding: 0; }
+li { list-style: none; }
+img, video, svg { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+img, video { height: auto; }
 
-        <section class="awards-section section-ink"><div class="section-frame awards-layout"><div class="awards-copy reveal"><div class="section-label section-label--light"><span class="section-label__rule"></span><span>07 / Recognition</span></div><h2>Top-rated trainer  
-<em>in Digital Egypt.</em></h2><p class="section-intro section-intro--light">Recognition matters most when it reflects a real commitment to making learning more practical, more relevant, and more generous.</p></div><div class="award-mark reveal reveal--delay-1"><span class="award-mark__icon">✦</span><span>Digital Egypt  
-Pioneers Initiatives</span><b>TOP  
-RATED</b></div></div></section>
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
 
-        <section class="methodology-section section-paper"><div class="section-frame"><div class="methodology-heading reveal"><div class="section-label"><span class="section-label__rule"></span><span>08 / Methodology</span></div><h2>Practical &amp;  
-<em>outcome-oriented.</em></h2><p class="section-intro">A teaching approach designed for market-ready capability, not just theoretical fluency.</p></div><div class="methodology-grid"><article class="method-card reveal"><span>01</span><h3>Practical first</h3><p>Start with the work people will actually do: campaign structures, briefs, research, offers, and decisions.</p></article><article class="method-card reveal reveal--delay-1"><span>02</span><h3>Outcome-led</h3><p>Every module is tied to a capability learners can demonstrate, discuss, and carry into a real opportunity.</p></article><article class="method-card reveal reveal--delay-2"><span>03</span><h3>Supported beyond class</h3><p>Mentorship keeps the momentum alive with context, feedback, and a clearer route from learning to action.</p></article></div></div></section>
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--accent); color: var(--on-accent); }
 
-        <section class="connect-section" id="connect"><div class="connect-section__image"><img src="/manus-storage/partnership-signal_48481db8.png" alt="Abstract cobalt signal paths converging" /></div><div class="section-frame connect-layout"><div class="connect-copy reveal"><div class="section-label"><span class="section-label__rule"></span><span>09 / Let’s connect</span></div><h2>Bring practical  
-<em>skills to life.</em></h2><p class="section-intro">If you represent an educational institution, government initiative, training partner, or organisation looking to empower learners with practical digital skills, let’s connect.</p><div class="connect-actions"><a class="button button--primary" href="mailto:ahmed_hamdeen@hotmail.com">Start a conversation <span>✉</span></a><a class="button button--outline" href="https://wa.me/201017577555" target="_blank" rel="noreferrer">Message on WhatsApp <span>↗</span></a></div></div><div class="connect-aside reveal reveal--delay-1"><div class="connect-aside__line"></div><span>Education / Growth / Opportunity</span><p>Let’s build the next useful thing.</p><div class="connect-aside__links"><a href="https://khamsat.com/user/ahmad-hamdeen" target="_blank" rel="noreferrer">Khamsat <span>↗</span></a><a href="https://linkedin.com/in/ahmad-hamdeen" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div></div></div></section>
-      </main>
+.wrap { max-width: var(--w); margin-inline: auto; padding-inline: var(--gutter); }
 
-      <footer class="site-footer"><div class="footer-inner"><a class="brand" href="#top"><img src="/manus-storage/ah-monogram_96ca1130.png" alt="" class="brand__mark" /><span class="brand__wordmark">ahmad hamdeen</span></a><p>Digital marketing with a human point of view.</p><div class="footer-links"><a href="mailto:ahmed_hamdeen@hotmail.com">Email</a><a href="https://linkedin.com/in/ahmad-hamdeen" target="_blank" rel="noreferrer">LinkedIn</a><a href="#top">Back to top</a></div></div><div class="footer-bottom"><span>© 2026 Ahmad Hamdeen</span><span>Based in Egypt · working across borders</span></div></footer>
+.skip {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+.skip:focus { top: 1rem; }
+
+/* Bilingual strings: English is in the markup, Arabic sits beside it. */
+.ar { display: none; }
+html[lang="ar"] .en { display: none; }
+html[lang="ar"] .ar { display: revert; }
+.btn.ar { display: none; }
+html[lang="ar"] .btn.en { display: none; }
+html[lang="ar"] .btn.ar { display: inline-flex; }
+
+/* Header ------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  min-height: 4rem;
+  padding-block: 0.65rem;
+  flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.brand:hover { color: var(--ink); }
+.brand .mark {
+  width: 1.6rem;
+  height: 1.6rem;
+  flex: none;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  line-height: 1.6rem;
+  text-align: center;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.9rem, 2vw, 1.6rem);
+  margin-inline-start: auto;
+  font-size: var(--step--1);
+}
+.nav a {
+  color: var(--ink-2);
+  text-decoration: none;
+  padding-block: 0.35rem;
+  border-bottom: 1px solid transparent;
+}
+.nav a:hover { color: var(--ink); border-bottom-color: var(--accent); }
+
+.tools { display: flex; align-items: center; gap: 0.4rem; }
+.tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font: inherit;
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.tool:hover { color: var(--ink); border-color: var(--ink-3); }
+.tool svg { width: 1rem; height: 1rem; }
+.tool .label { white-space: nowrap; }
+
+/* Hero --------------------------------------------------------- */
+.hero { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2rem, 4vw, 3rem); }
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.9fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+.eyebrow {
+  font-size: var(--step--1);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  line-height: 1.4;
+}
+h1 {
+  font-family: var(--serif);
+  font-size: var(--step-4);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  margin-top: 0.85rem;
+}
+.hero-lead {
+  font-size: clamp(1.125rem, 0.95rem + 0.75vw, 1.4375rem);
+  line-height: 1.45;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+  max-width: 34ch;
+  margin-top: 1.25rem;
+}
+.hero-note { color: var(--ink-2); margin-top: 0.9rem; max-width: 40ch; }
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.9rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.8rem 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  font-size: var(--step-0);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.btn svg { width: 1.05rem; height: 1.05rem; flex: none; }
+.btn--primary { background: var(--accent); color: var(--on-accent); }
+.btn--primary:hover { background: var(--accent-hover); color: var(--on-accent); text-decoration: none; }
+.btn--ghost { border-color: var(--line); color: var(--ink); }
+.btn--ghost:hover { border-color: var(--ink-3); color: var(--ink); text-decoration: none; }
+
+[dir="rtl"] .flip { transform: scaleX(-1); }
+
+/* At a glance panel */
+.facts { border-top: 2px solid var(--ink); padding-top: 1rem; }
+.facts div + div { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+.facts dt {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 0.35rem;
+}
+.facts dd { color: var(--ink); line-height: 1.5; }
+
+/* Proof strip */
+.proof { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.proof-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0;
+  padding-block: 1rem;
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
+.proof-label { color: var(--ink-3); margin-inline-end: 1.25rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.proof li { white-space: nowrap; }
+.proof li + li {
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: clamp(0.75rem, 1.5vw, 1.4rem);
+  margin-inline-start: clamp(0.75rem, 1.5vw, 1.4rem);
+}
+
+/* Sections ----------------------------------------------------- */
+.section { padding-block: clamp(3rem, 6.5vw, 5.5rem); border-top: 1px solid var(--line); }
+.section-head { max-width: 46rem; }
+h2 {
+  font-family: var(--serif);
+  font-size: var(--step-3);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-top: 0.7rem;
+}
+.section-lead {
+  font-size: var(--step-1);
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 40ch;
+  margin-top: 1.1rem;
+}
+.prose { max-width: 62ch; }
+.prose p + p { margin-top: 1rem; }
+.prose p { line-height: 1.7; }
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+}
+.about-grid h2 { margin-top: 0.7rem; }
+
+/* Row lists (training, work history) */
+.rows { margin-top: 2.25rem; border-top: 1px solid var(--line); }
+.rows li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.35fr) auto;
+  gap: 0.15rem 1.75rem;
+  padding-block: 1.05rem;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+.rows .org { font-weight: 600; }
+.rows .role { color: var(--ink-2); }
+.rows .when {
+  color: var(--ink-3);
+  font-size: var(--step--1);
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+.rows li > * { min-width: 0; }
+.award {
+  display: flex;
+  gap: 0.9rem;
+  align-items: baseline;
+  margin-top: 1.5rem;
+  padding: 1rem 1.15rem;
+  background: var(--accent-soft);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: var(--radius);
+  max-width: 46rem;
+}
+.award svg { width: 1.1rem; height: 1.1rem; flex: none; color: var(--accent); }
+.award p { color: var(--ink); }
+
+/* Video */
+.recap-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.video-block { margin-top: 0; }
+@media (max-width: 62rem) {
+  .recap-grid { grid-template-columns: minmax(0, 1fr); }
+  .recap-grid .video-block { margin-top: 0.5rem; }
+}
+.video-frame {
+  background: #000;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+.video-frame video { width: 100%; height: 100%; object-fit: cover; }
+.video-caption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  justify-content: space-between;
+  margin-top: 0.85rem;
+  font-size: var(--step--1);
+  color: var(--ink-3);
+}
+
+/* Figures (campaign numbers) */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 2rem;
+}
+.figures div { background: var(--bg); padding: 1.25rem 1.2rem 1.35rem; }
+.figures .v {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 1.1rem + 1.6vw, 2.375rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.figures .k {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: var(--step--1);
+  color: var(--ink-3);
+  line-height: 1.4;
+}
+.caveat {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  max-width: 62ch;
+  color: var(--ink-2);
+}
+.caveat strong { color: var(--ink); font-weight: 600; }
+
+/* Services */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  margin-top: 2.25rem;
+}
+.card { border-top: 2px solid var(--ink); padding-top: 1.1rem; }
+.card h3 { font-family: var(--serif); font-size: var(--step-2); line-height: 1.15; letter-spacing: -0.01em; }
+.card p { margin-top: 0.7rem; color: var(--ink-2); max-width: 44ch; }
+.ticks { margin-top: 1rem; }
+.ticks li { display: flex; gap: 0.6rem; padding-block: 0.3rem; color: var(--ink-2); }
+.ticks svg { width: 0.9rem; height: 0.9rem; flex: none; margin-top: 0.45rem; color: var(--accent); }
+
+/* Steps */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 2.25rem;
+  counter-reset: step;
+}
+.steps li { border-top: 1px solid var(--line); padding-top: 0.9rem; }
+.steps-title {
+  font-family: var(--serif);
+  font-size: var(--step-2);
+  letter-spacing: -0.01em;
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.steps .n {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+.steps p { color: var(--ink-2); }
+
+/* Reviews */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  margin-top: 2.25rem;
+  align-items: start;
+}
+.scorecard { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.35rem 1.4rem; }
+.scorecard dl { display: grid; grid-template-columns: 1fr auto; gap: 0.55rem 1rem; }
+.scorecard dt { color: var(--ink-2); }
+.scorecard dd { font-variant-numeric: tabular-nums; font-weight: 600; }
+.scorecard .note { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--line); font-size: var(--step--1); color: var(--ink-3); }
+figure { margin: 1.75rem 0 0; }
+blockquote {
+  margin: 0;
+  padding-inline-start: 1.15rem;
+  border-inline-start: 3px solid var(--accent);
+  font-family: var(--ar);
+  font-size: var(--step-1);
+  line-height: 1.9;
+}
+figcaption { margin-top: 0.7rem; font-size: var(--step--1); color: var(--ink-3); padding-inline-start: 1.15rem; }
+
+/* Contact */
+.contact { background: var(--surface); border-top: 1px solid var(--line); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.contact h2 { max-width: 20ch; }
+.contact-links { margin-top: 1.75rem; }
+.contact-links a,
+.contact-links .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 0.85rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.contact-links a:last-child,
+.contact-links .row:last-child { border-bottom: 1px solid var(--line); }
+.contact-links a:hover { color: var(--accent); }
+.contact-links .row { color: var(--ink-2); }
+.contact-links .meta { font-size: var(--step--1); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.contact-cta { margin-top: 1.75rem; }
+.contact-cta p { color: var(--ink-2); margin-bottom: 1rem; max-width: 40ch; }
+
+/* Footer */
+.site-footer { padding-block: 2.25rem 3rem; border-top: 1px solid var(--line); }
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: var(--step--1);
+  color: var(--ink-3);
+}
+.footer-inner nav { display: flex; gap: 1.25rem; }
+.footer-inner a { color: var(--ink-2); text-decoration: none; }
+.footer-inner a:hover { color: var(--accent); text-decoration: underline; }
+
+/* Responsive --------------------------------------------------- */
+@media (max-width: 62rem) {
+  .hero-grid, .about-grid, .reviews-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-lead { max-width: 46ch; }
+  .facts dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 0; }
+  .facts div + div { margin-top: 0; padding-top: 0; border-top: 0; border-inline-start: 1px solid var(--line); padding-inline-start: 1.25rem; }
+  .facts div:first-child { padding-inline-start: 0; }
+}
+
+@media (max-width: 44rem) {
+  .header-inner { gap: 0.75rem; padding-block: 0.6rem; }
+  .nav {
+    order: 3;
+    width: 100%;
+    margin-inline-start: 0;
+    gap: 1.1rem;
+    padding-top: 0.15rem;
+    border-top: 1px solid var(--line);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { white-space: nowrap; font-size: 0.8125rem; }
+  .tools { margin-inline-start: auto; }
+  .tool { padding: 0.4rem 0.5rem; }
+  .tool svg { width: 1.05rem; height: 1.05rem; }
+
+  .rows li { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
+  .rows .when { text-align: start; margin-top: 0.35rem; }
+  .figures { grid-template-columns: minmax(0, 1fr); }
+  .cards, .steps { grid-template-columns: minmax(0, 1fr); }
+  .facts dl { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }
+  .facts div + div { border-inline-start: 0; padding-inline-start: 0; border-top: 1px solid var(--line); padding-top: 0.9rem; }
+  .video-caption { justify-content: flex-start; }
+}
+
+/* Arabic type -------------------------------------------------- */
+html[lang="ar"] body { font-family: var(--ar); line-height: 1.85; }
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] .figures .v,
+html[lang="ar"] .steps .n { font-family: var(--ar); font-weight: 600; letter-spacing: 0; }
+html[lang="ar"] h1 { font-size: clamp(2.125rem, 1.4rem + 3vw, 3.375rem); line-height: 1.28; }
+html[lang="ar"] h2 { line-height: 1.35; }
+html[lang="ar"] .eyebrow { letter-spacing: 0; font-size: 0.8125rem; }
+html[lang="ar"] .hero-lead { line-height: 1.6; max-width: 40ch; }
+html[lang="ar"] .facts dt { letter-spacing: 0; }
+html[lang="ar"] .rows .when { font-variant-numeric: normal; }
+
+/* Motion and print --------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media print {
+  .site-header, .hero-actions, .video-frame, .contact-cta { display: none; }
+  body { background: #fff; color: #000; }
+  .section { border-top: 1px solid #ccc; padding-block: 1.5rem; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="ar" lang="ar">تجاوز إلى المحتوى</span></a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">A</span>
+      <span class="en">Ahmad Hamdeen</span><span class="ar" lang="ar">أحمد حمدين</span>
+    </a>
+
+    <nav class="nav" aria-label="Sections" data-label-en="Sections" data-label-ar="أقسام الصفحة">
+      <a href="#training"><span class="en">Training</span><span class="ar" lang="ar">التدريب</span></a>
+      <a href="#work"><span class="en">Work</span><span class="ar" lang="ar">الأعمال</span></a>
+      <a href="#services"><span class="en">Services</span><span class="ar" lang="ar">الخدمات</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="ar" lang="ar">تواصل</span></a>
+    </nav>
+
+    <div class="tools">
+      <button class="tool" id="theme-btn" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" hidden>
+          <circle cx="12" cy="12" r="4.2"></circle>
+          <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"></path>
+        </svg>
+        <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z"></path>
+        </svg>
+      </button>
+      <button class="tool" id="lang-btn" type="button" aria-label="Switch to Arabic" title="Switch to Arabic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3.2 9.5h17.6M3.2 14.5h17.6M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+        </svg>
+        <span class="label"><span class="en" lang="ar">العربية</span><span class="ar" lang="ar">English</span></span>
+      </button>
     </div>
-  </body>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ Hero ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">
+        <span class="en">Digital marketing strategist and trainer · Egypt</span>
+        <span class="ar" lang="ar">استراتيجي تسويق رقمي ومدرّب · مصر</span>
+      </p>
+      <h1 id="hero-title">
+        <span class="en">Ahmad Hamdeen</span>
+        <span class="ar" lang="ar">أحمد حمدين</span>
+      </h1>
+      <p class="hero-lead">
+        <span class="en">I train marketers and freelancers to run their own campaigns. I plan and run paid campaigns for e-commerce and service brands in Egypt and the Gulf.</span>
+        <span class="ar" lang="ar">أدرّب المسوّقين والمستقلين على إدارة حملاتهم بأنفسهم، وأخطّط وأدير حملات مدفوعة لمتاجر إلكترونية وشركات خدمات في مصر والخليج.</span>
+      </p>
+      <p class="hero-note">
+        <span class="en">Six years in digital marketing and media buying, four of them training.</span>
+        <span class="ar" lang="ar">ست سنوات في التسويق الرقمي وشراء المساحات الإعلانية، أربع منها في التدريب.</span>
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn--primary en" href="https://wa.me/201017577555?text=Hi+Ahmad%2C+I+found+your+portfolio.+Here+is+what+I+sell%2C+the+markets+I+sell+in%2C+and+my+current+monthly+ad+spend%3A" target="_blank" rel="noopener">
+          Message me on WhatsApp
+          <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
+        </a>
+        <a class="btn btn--primary ar" href="https://wa.me/201017577555?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B+%D8%A3%D8%AD%D9%85%D8%AF%D8%8C+%D9%88%D8%B5%D9%84%D8%AA+%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%83.+%D9%87%D8%B0%D8%A7+%D9%85%D8%A7+%D8%A3%D8%A8%D9%8A%D8%B9%D9%87%D8%8C+%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%AA%D9%8A+%D8%A3%D8%A8%D9%8A%D8%B9+%D9%81%D9%8A%D9%87%D8%A7%D8%8C+%D9%88%D9%85%D8%B5%D8%B1%D9%88%D9%81+%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA+%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A+%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A%3A" target="_blank" rel="noopener">
+          <span lang="ar">راسلني على واتساب</span>
+          <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
+        </a>
+        <a class="btn btn--ghost" href="#work">
+          <span class="en">See the work</span><span class="ar" lang="ar">شاهد الأعمال</span>
+        </a>
+      </div>
+    </div>
+
+    <aside class="facts" aria-label="At a glance" data-label-en="At a glance" data-label-ar="لمحة سريعة">
+      <dl>
+        <div>
+          <dt><span class="en">Now</span><span class="ar" lang="ar">الآن</span></dt>
+          <dd>
+            <span class="en">Digital marketing manager at Creative Partners, Oman</span>
+            <span class="ar" lang="ar">مدير تسويق رقمي في Creative Partners، عُمان</span>
+          </dd>
+        </div>
+        <div>
+          <dt><span class="en">Trains with</span><span class="ar" lang="ar">يدرّب مع</span></dt>
+          <dd>
+            <span class="en">Udacity, Leading 365, Creativa Benha, Makeen Oman</span>
+            <span class="ar" lang="ar">Udacity وLeading 365 وCreativa بنها وMakeen عُمان</span>
+          </dd>
+        </div>
+        <div>
+          <dt><span class="en">Runs campaigns for</span><span class="ar" lang="ar">يدير حملات لـ</span></dt>
+          <dd>
+            <span class="en">E-commerce and service brands, Egypt and the Gulf</span>
+            <span class="ar" lang="ar">متاجر إلكترونية وشركات خدمات، مصر والخليج</span>
+          </dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ Institutions ============ -->
+<div class="proof">
+  <div class="wrap">
+    <ul class="proof-inner">
+      <li class="proof-label"><span class="en">Programmes and teams</span><span class="ar" lang="ar">برامج وفرق</span></li>
+      <li>Udacity</li>
+      <li>Leading 365</li>
+      <li>Digital Egypt Pioneers Initiative</li>
+      <li>Creativa Benha</li>
+      <li>Makeen Oman</li>
+      <li>Creative Partners</li>
+      <li>ProgressMax</li>
+      <li>Attitude General Trading</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ About ============ -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow"><span class="en">About</span><span class="ar" lang="ar">نبذة</span></p>
+      <h2 id="about-title">
+        <span class="en">Six years of campaigns, four of them teaching them.</span>
+        <span class="ar" lang="ar">ست سنوات من الحملات، وأربع في تعليمها.</span>
+      </h2>
+    </div>
+    <div class="prose">
+      <p>
+        <span class="en">I started buying media for online stores in 2020, first freelance through Khamsat and Upwork, then in house for a trading and e-commerce company in Dubai. Since then I have run Meta, Google and TikTok campaigns for stores and service businesses in Egypt, the UAE, Kuwait and Oman, and I have been a digital marketing manager in Kuwait and Oman.</span>
+        <span class="ar" lang="ar">بدأت شراء المساحات الإعلانية للمتاجر الإلكترونية في 2020، أولاً كمستقل عبر خمسات وUpwork، ثم داخل شركة تجارة إلكترونية في دبي. بعدها أدرت حملات على ميتا وجوجل وتيك توك لمتاجر وشركات خدمات في مصر والإمارات والكويت وعُمان، وعملت مدير تسويق رقمي في الكويت وعُمان.</span>
+      </p>
+      <p>
+        <span class="en">Most of my work now is training. I run cohort programmes for institutions and mentor freelancers one to one, in a classroom, in a computer lab and online. The teaching comes from accounts I still run, so the examples are current.</span>
+        <span class="ar" lang="ar">معظم عملي الآن تدريب. أدير برامج متكاملة لمؤسسات، وأرشد المستقلين فردياً، في قاعة تدريب أو معمل كمبيوتر أو أونلاين. التدريب مبني على حسابات ما زلت أديرها، فالأمثلة حديثة.</span>
+      </p>
+      <p>
+        <span class="en">I work in Arabic and English, with clients and trainees in Egypt and the Gulf. The two markets behave differently enough that the plan has to change.</span>
+        <span class="ar" lang="ar">أعمل بالعربية والإنجليزية، مع عملاء ومتدرّبين في مصر والخليج. السوقان يختلفان بما يكفي لتغيير الخطة.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Training ============ -->
+<section class="section" id="training" aria-labelledby="training-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="en">Training and cohorts</span><span class="ar" lang="ar">التدريب والبرامج</span></p>
+      <h2 id="training-title">
+        <span class="en">Cohort programmes, and one to one.</span>
+        <span class="ar" lang="ar">برامج متكاملة، وإرشاد فردي.</span>
+      </h2>
+      <p class="section-lead">
+        <span class="en">Most of my work now is training: full programmes for institutions, and mentoring for freelancers who are building a practice.</span>
+        <span class="ar" lang="ar">معظم عملي الآن تدريب: برامج كاملة لمؤسسات، وإرشاد لمستقلين يبنون عملهم.</span>
+      </p>
+    </div>
+
+    <ul class="rows">
+      <li>
+        <span class="org">Udacity</span>
+        <span class="role"><span class="en">Freelancing and career coach</span><span class="ar" lang="ar">مدرب استقلال مهني وتطوير مسار</span></span>
+        <span class="when"><span class="en">Nov 2022 to now</span><span class="ar" lang="ar">من نوفمبر 2022 حتى الآن</span></span>
+      </li>
+      <li>
+        <span class="org">Leading 365</span>
+        <span class="role"><span class="en">Skills and freelancing trainer, Digital Egypt Pioneers Initiative, rounds 1 to 4</span><span class="ar" lang="ar">مدرب مهارات واستقلال مهني، مبادرة روّاد مصر الرقمية، الدفعات 1 إلى 4</span></span>
+        <span class="when"><span class="en">Mar 2024 to now</span><span class="ar" lang="ar">من مارس 2024 حتى الآن</span></span>
+      </li>
+      <li>
+        <span class="org">Right Solutions, Creativa Benha</span>
+        <span class="role"><span class="en">Digital marketing and freelancing trainer</span><span class="ar" lang="ar">مدرب تسويق رقمي واستقلال مهني</span></span>
+        <span class="when"><span class="en">2025 to now</span><span class="ar" lang="ar">من 2025 حتى الآن</span></span>
+      </li>
+      <!-- PLACEHOLDER: the dates for Makeen Oman are not recorded anywhere on his sites.
+           Add them here, in both languages, e.g. "2024 to now" / "من 2024 حتى الآن". -->
+      <li>
+        <span class="org">Makeen, Oman</span>
+        <span class="role"><span class="en">Programme levels 1, 2 and 3</span><span class="ar" lang="ar">برنامج المستويات 1 و2 و3</span></span>
+        <span class="when"><span class="en">Oman</span><span class="ar" lang="ar">عُمان</span></span>
+      </li>
+    </ul>
+
+    <div class="award">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="9" r="5.2"></circle>
+        <path d="M8.4 13.6 7 21.2l5-2.4 5 2.4-1.4-7.6"></path>
+      </svg>
+      <p>
+        <span class="en"><strong>Top rated trainer.</strong> Awarded by 365 Leading for the third round of the Digital Egypt Pioneers Initiative.</span>
+        <span class="ar" lang="ar"><strong>مدرّب الأعلى تقييماً.</strong> من 365 Leading عن الدفعة الثالثة من مبادرة روّاد مصر الرقمية.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Video ============ -->
+<section class="section" id="recap" aria-labelledby="recap-title">
+  <div class="wrap recap-grid">
+    <div class="section-head">
+      <p class="eyebrow"><span class="en">2026 in review</span><span class="ar" lang="ar">حصيلة 2026</span></p>
+      <h2 id="recap-title">
+        <span class="en">A year in twenty-eight seconds.</span>
+        <span class="ar" lang="ar">عام كامل في 28 ثانية.</span>
+      </h2>
+      <p class="section-lead">
+        <span class="en">Online cohorts, the messages that came after the sessions, the 365 Leading award, classroom and stage sessions, and group photos with participants.</span>
+        <span class="ar" lang="ar">دفعات أونلاين، ورسائل وصلت بعد الجلسات، وجائزة 365 Leading، وجلسات في قاعات وعلى مسرح، وصور جماعية مع المشاركين.</span>
+      </p>
+    </div>
+
+    <div class="video-block">
+      <div class="video-frame">
+        <video controls playsinline preload="none" poster="recap-poster.jpg" width="1280" height="720"
+               aria-label="2026 in review" data-label-en="2026 in review" data-label-ar="حصيلة 2026">
+          <source src="recap-web.mp4" type="video/mp4">
+          <p class="prose">
+            <span class="en">Your browser cannot play this video. <a href="recap-web.mp4">Download it instead</a>.</span>
+            <span class="ar" lang="ar">متصفحك لا يستطيع تشغيل الفيديو. <a href="recap-web.mp4">حمّله من هنا</a>.</span>
+          </p>
+        </video>
+      </div>
+      <div class="video-caption">
+        <span><span class="en">Faces of participants appear in the video.</span><span class="ar" lang="ar">تظهر في الفيديو وجوه المشاركين.</span></span>
+        <span><span class="en">Recorded in 2026.</span><span class="ar" lang="ar">صُوّر في 2026.</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Campaign work ============ -->
+<section class="section" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="en">Campaign work</span><span class="ar" lang="ar">عمل الحملات</span></p>
+      <h2 id="work-title">
+        <span class="en">One campaign, with the numbers and the caveats.</span>
+        <span class="ar" lang="ar">حملة واحدة، بأرقامها وتحفّظاتها.</span>
+      </h2>
+      <p class="section-lead">
+        <span class="en">A capture from a Meta Ads Manager account I ran. Client and product names are covered.</span>
+        <span class="ar" lang="ar">لقطة من حساب Meta Ads Manager أدرته. أسماء العملاء والمنتجات مغطّاة.</span>
+      </p>
+    </div>
+
+    <div class="figures">
+      <div>
+        <span class="v">404</span>
+        <span class="k"><span class="en">Website purchases</span><span class="ar" lang="ar">مشتريات عبر الموقع</span></span>
+      </div>
+      <div>
+        <span class="v">$4,563.62</span>
+        <span class="k"><span class="en">Spent</span><span class="ar" lang="ar">المصروف</span></span>
+      </div>
+      <div>
+        <span class="v">$15,766.06</span>
+        <span class="k"><span class="en">Purchase conversion value</span><span class="ar" lang="ar">قيمة التحويلات (بحسب ميتا)</span></span>
+      </div>
+    </div>
+
+    <p class="caveat">
+      <span class="en"><strong>What these figures do not prove.</strong> The campaign carries a pixel issue in its own name, and Meta counts attributed conversions, not confirmed sales. The capture shows no date range, account name or currency, so I read these as reporting figures, not as a proven result.</span>
+      <span class="ar" lang="ar"><strong>ما لا تُثبته هذه الأرقام.</strong> اسم الحملة نفسه يحمل ملاحظة بخلل في البيكسل، وميتا تحسب التحويلات المنسوبة إليها لا المبيعات المؤكدة. واللقطة لا تُظهر الفترة ولا اسم الحساب ولا العملة، لذلك أقرأها كأرقام تقارير لا كنتيجة مثبتة.</span>
+    </p>
+
+    <!-- PLACEHOLDER: add a second case with the client named, the period, and the result
+         the client agreed you can publish. Two or three of these are what a corporate
+         buyer asks for first. Keep the same honesty about what the numbers cover. -->
+    <p class="prose" style="margin-top:1.5rem">
+      <span class="en">A number you can defend is worth more than a bigger one you cannot. If you want the account walkthrough, ask and I will share the screen.</span>
+      <span class="ar" lang="ar">الرقم الذي تستطيع الدفاع عنه أفضل من رقم أكبر لا تستطيع. لو أردت استعراض الحساب، اطلبه وأشاركه معك على الشاشة.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ Services ============ -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="en">Services</span><span class="ar" lang="ar">الخدمات</span></p>
+      <h2 id="services-title">
+        <span class="en">Two ways to work together.</span>
+        <span class="ar" lang="ar">طريقتان للعمل معي.</span>
+      </h2>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <h3><span class="en">Training and mentoring</span><span class="ar" lang="ar">التدريب والإرشاد</span></h3>
+        <p>
+          <span class="en">Cohort programmes for institutions, and one to one mentoring for freelancers: digital marketing, media buying, and finding and keeping clients.</span>
+          <span class="ar" lang="ar">برامج متكاملة للمؤسسات، وإرشاد فردي للمستقلين: التسويق الرقمي، وشراء الإعلانات، وإيجاد العملاء والحفاظ عليهم.</span>
+        </p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Programme design, slides and workbooks</span><span class="ar" lang="ar">تصميم البرنامج والمادة التدريبية</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Classroom, computer lab or online</span><span class="ar" lang="ar">قاعة تدريب أو معمل أو أونلاين</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Arabic and English</span><span class="ar" lang="ar">بالعربية والإنجليزية</span></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3><span class="en">Paid campaigns</span><span class="ar" lang="ar">الحملات المدفوعة</span></h3>
+        <p>
+          <span class="en">Meta, Google and TikTok: the plan, the tracking, the launch, and the weekly work of cutting what does not pay back. For e-commerce and service brands in Egypt and the Gulf.</span>
+          <span class="ar" lang="ar">ميتا وجوجل وتيك توك: الخطة، والتتبّع، والإطلاق، والعمل الأسبوعي على إيقاف ما لا يعود. لمتاجر إلكترونية وشركات خدمات في مصر والخليج.</span>
+        </p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Account and pixel setup, or an audit of what you have</span><span class="ar" lang="ar">إعداد الحساب والبيكسل، أو مراجعة ما لديك</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Creative direction and testing</span><span class="ar" lang="ar">توجيه الإبداع واختباره</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">A weekly report you can read in five minutes</span><span class="ar" lang="ar">تقرير أسبوعي يُقرأ في خمس دقائق</span></li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="steps-title"><span class="en">How to start</span><span class="ar" lang="ar">كيف نبدأ</span></h3>
+    <ol class="steps">
+      <li>
+        <span class="n">1</span>
+        <p><span class="en">Message me on WhatsApp with what you sell, the markets you sell in, and your current monthly ad spend.</span><span class="ar" lang="ar">راسلني على واتساب بما تبيعه، والأسواق التي تبيع فيها، ومصروفك الإعلاني الشهري الحالي.</span></p>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <p><span class="en">I read the account or the brief you send, and reply with what I would change first.</span><span class="ar" lang="ar">أقرأ الحساب أو الموجز الذي ترسله، وأرد بما سأغيّره أولاً.</span></p>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <p><span class="en">If it fits, we agree the scope, the dates and the fee before any work starts.</span><span class="ar" lang="ar">لو مناسب، نتفق على النطاق والمواعيد والأتعاب قبل بدء أي عمل.</span></p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ Reviews ============ -->
+<section class="section" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="en">Reviews</span><span class="ar" lang="ar">تقييمات</span></p>
+      <h2 id="reviews-title">
+        <span class="en">What trainees and clients said, and where it comes from.</span>
+        <span class="ar" lang="ar">ما قاله المتدرّبون والعملاء، ومن أين جاء.</span>
+      </h2>
+      <p class="section-lead">
+        <span class="en">Paraphrases from public LinkedIn posts, session chats and Khamsat reviews between 2024 and 2026. Names stay out until each person agrees to be quoted.</span>
+        <span class="ar" lang="ar">ملخّصات من منشورات عامة على لينكدإن، ومحادثات جلسات، وتقييمات على خمسات بين 2024 و2026. الأسماء لا تُذكر حتى يوافق صاحبها على الاقتباس.</span>
+      </p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="scorecard">
+        <dl>
+          <dt><span class="en">Khamsat, service quality</span><span class="ar" lang="ar">خمسات، جودة الخدمة</span></dt>
+          <dd>4.7 / 5</dd>
+          <dt><span class="en">Communication and follow-up</span><span class="ar" lang="ar">التواصل والمتابعة</span></dt>
+          <dd>5.0 / 5</dd>
+          <dt><span class="en">Delivery on time</span><span class="ar" lang="ar">التسليم في الوقت</span></dt>
+          <dd>5.0 / 5</dd>
+        </dl>
+        <p class="note">
+          <span class="en">20 reviews. No new reviews in the last six months.</span>
+          <span class="ar" lang="ar">20 تقييماً. لا تقييمات جديدة في الأشهر الستة الأخيرة.</span>
+        </p>
+      </div>
+
+      <div>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Explanations that stay simple and connect to the actual work.</span><span class="ar" lang="ar">شرح يبقى بسيطاً ومتصلاً بالعمل الفعلي.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Follow-up after every session, including questions answered outside class.</span><span class="ar" lang="ar">متابعة بعد كل جلسة، وأسئلة يُجاب عنها خارج القاعة.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">Freelancing made concrete: portfolio, ad account, pricing, proposals.</span><span class="ar" lang="ar">العمل الحر بشكل ملموس: البورتفوليو، والحساب الإعلاني، والتسعير، وعروض العمل.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span class="en">A patient manner. Several said they were sorry when the course ended.</span><span class="ar" lang="ar">أسلوب صبور. أكثر من واحد قال إنه تأسّف على انتهاء الدورة.</span></li>
+        </ul>
+
+        <figure>
+          <blockquote dir="rtl" lang="ar">
+            هذا الإنسان كنز وفوق الرائع فعلًا، أنصح وبشدة التعامل معه.
+          </blockquote>
+          <figcaption>
+            <span class="en">Khamsat buyer, marketing plan order. Name withheld.</span>
+            <span class="ar" lang="ar">مشترٍ على خمسات، طلب خطة تسويقية. الاسم محجوب.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- PLACEHOLDER: replace the paraphrases above with named, quoted testimonials as each
+         person agrees. A named client with a company and a link is worth ten anonymous ones.
+         Format: <blockquote> quote </blockquote> plus name, role, company. -->
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow"><span class="en">Contact</span><span class="ar" lang="ar">تواصل</span></p>
+      <h2 id="contact-title">
+        <span class="en">Tell me what you sell.</span>
+        <span class="ar" lang="ar">قل لي ما تبيعه.</span>
+      </h2>
+      <div class="contact-cta">
+        <p>
+          <span class="en">Send what you sell, where you sell it, and what you have already tried. I answer in Arabic or English, usually within one working day.</span>
+          <span class="ar" lang="ar">أرسل ما تبيعه، وأين تبيعه، وما جرّبته من قبل. أرد بالعربية أو الإنجليزية، عادةً خلال يوم عمل.</span>
+        </p>
+        <a class="btn btn--primary en" href="https://wa.me/201017577555?text=Hi+Ahmad%2C+I+found+your+portfolio.+Here+is+what+I+sell%2C+the+markets+I+sell+in%2C+and+my+current+monthly+ad+spend%3A" target="_blank" rel="noopener">
+          Message me on WhatsApp
+          <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
+        </a>
+        <a class="btn btn--primary ar" href="https://wa.me/201017577555?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B+%D8%A3%D8%AD%D9%85%D8%AF%D8%8C+%D9%88%D8%B5%D9%84%D8%AA+%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%83.+%D9%87%D8%B0%D8%A7+%D9%85%D8%A7+%D8%A3%D8%A8%D9%8A%D8%B9%D9%87%D8%8C+%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%AA%D9%8A+%D8%A3%D8%A8%D9%8A%D8%B9+%D9%81%D9%8A%D9%87%D8%A7%D8%8C+%D9%88%D9%85%D8%B5%D8%B1%D9%88%D9%81+%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA+%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A+%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A%3A" target="_blank" rel="noopener">
+          <span lang="ar">راسلني على واتساب</span>
+          <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-links">
+      <!-- PLACEHOLDER: add an email address here if you want one on the page.
+           Your older sites publish two different ones (samora992002@gmail.com and
+           ahmed_hamdeen@hotmail.com), so this page does not guess. -->
+      <a href="https://wa.me/201017577555" target="_blank" rel="noopener">
+        <span><span class="en">WhatsApp</span><span class="ar" lang="ar">واتساب</span></span>
+        <span class="meta" dir="ltr">+20 101 757 5555</span>
+      </a>
+      <a href="https://www.linkedin.com/in/ahmad-hamdeen/" target="_blank" rel="noopener">
+        <span>LinkedIn</span>
+        <span class="meta">/in/ahmad-hamdeen</span>
+      </a>
+      <a href="https://khamsat.com/user/ahmad-hamdeen" target="_blank" rel="noopener">
+        <span><span class="en">Khamsat profile</span><span class="ar" lang="ar">حساب خمسات</span></span>
+        <span class="meta"><span class="en">20 reviews</span><span class="ar" lang="ar">20 تقييماً</span></span>
+      </a>
+      <div class="row">
+        <span><span class="en">Based in</span><span class="ar" lang="ar">مقر العمل</span></span>
+        <span class="meta"><span class="en">Egypt, Cairo time</span><span class="ar" lang="ar">مصر، بتوقيت القاهرة</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><span class="en">© 2026 Ahmad Hamdeen</span><span class="ar" lang="ar">© 2026 أحمد حمدين</span></p>
+    <nav aria-label="Footer" data-label-en="Footer" data-label-ar="تذييل الصفحة">
+      <a href="https://www.linkedin.com/in/ahmad-hamdeen/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wa.me/201017577555" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="#top"><span class="en">Back to top</span><span class="ar" lang="ar">أعلى الصفحة</span></a>
+    </nav>
+    <p><span class="en">Updated December 2026</span><span class="ar" lang="ar">آخر تحديث: ديسمبر 2026</span></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('theme-btn');
+  var langBtn = document.getElementById('lang-btn');
+  var sun = document.getElementById('icon-sun');
+  var moon = document.getElementById('icon-moon');
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+
+  var TITLE = {
+    en: 'Ahmad Hamdeen · Digital marketing strategist and trainer',
+    ar: 'أحمد حمدين · استراتيجي تسويق رقمي ومدرّب'
+  };
+  var DESC = {
+    en: 'Ahmad Hamdeen is a digital marketing strategist and trainer in Egypt. He runs paid campaigns for e-commerce and service brands, and trains marketers and freelancers in Egypt and the Gulf.',
+    ar: 'أحمد حمدين، استراتيجي تسويق رقمي ومدرّب في مصر. يدير حملات مدفوعة لمتاجر إلكترونية وشركات خدمات، ويدرّب المسوّقين والمستقلين في مصر والخليج.'
+  };
+
+  function isAr() { return root.getAttribute('lang') === 'ar'; }
+
+  function currentTheme() {
+    var set = root.getAttribute('data-theme');
+    if (set === 'light' || set === 'dark') return set;
+    return mq.matches ? 'dark' : 'light';
+  }
+
+  function paintTheme() {
+    var toDark = currentTheme() === 'light';
+    var ar = isAr();
+    if (sun) sun.hidden = !toDark;
+    if (moon) moon.hidden = toDark;
+    var label = toDark
+      ? (ar ? 'التبديل إلى الوضع الداكن' : 'Switch to dark theme')
+      : (ar ? 'التبديل إلى الوضع الفاتح' : 'Switch to light theme');
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-label', label);
+      themeBtn.title = label;
+    }
+  }
+
+  function paintLang() {
+    var ar = isAr();
+    root.setAttribute('lang', ar ? 'ar' : 'en');
+    root.setAttribute('dir', ar ? 'rtl' : 'ltr');
+    document.title = ar ? TITLE.ar : TITLE.en;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute('content', ar ? DESC.ar : DESC.en);
+
+    var labelled = document.querySelectorAll('[data-label-en]');
+    for (var i = 0; i < labelled.length; i++) {
+      var el = labelled[i];
+      el.setAttribute('aria-label', el.getAttribute(ar ? 'data-label-ar' : 'data-label-en'));
+    }
+
+    if (langBtn) {
+      var langLabel = ar ? 'Switch to English' : 'Switch to Arabic';
+      langBtn.setAttribute('aria-label', langLabel);
+      langBtn.title = langLabel;
+    }
+    paintTheme();
+  }
+
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = currentTheme() === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('ah-theme', next); } catch (e) {}
+      paintTheme();
+    });
+  }
+
+  if (langBtn) {
+    langBtn.addEventListener('click', function () {
+      var next = isAr() ? 'en' : 'ar';
+      try { localStorage.setItem('ah-lang', next); } catch (e) {}
+      root.setAttribute('lang', next);
+      paintLang();
+    });
+  }
+
+  if (mq.addEventListener) {
+    mq.addEventListener('change', function () {
+      if (!root.getAttribute('data-theme')) paintTheme();
+    });
+  }
+
+  paintLang();
+})();
+</script>
+</body>
 </html>
